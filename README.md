@@ -1,7 +1,7 @@
 # Hi, I'm Bishant Basnet 👋
 
 **Computer Science junior at Morgan State University** · 3.74 GPA · Dean's List
-First-generation student from Pokhara, Nepal 🇳🇵, building software that solves real problems for real people on campus.
+Motivated student from Pokhara, Nepal 🇳🇵, building software that solves real problems for real people.
 
 ---
 
@@ -9,14 +9,14 @@ First-generation student from Pokhara, Nepal 🇳🇵, building software that so
 
 - **Food Resource Center Inventory System** (Software Development Lead): a digital inventory-tracking system that replaces the Morgan State Food Resource Center's manual records. *(in progress)*
 - **AI agent for Morgan students**: one place to find your advisor, campus events and schedule plans. *(in progress)*
-- **"Finding Our Place"**: undergraduate research funded by a **$1,500 CreativeEdge Mini-Grant** (Office of Undergraduate Research), studying what international students need and building a digital support hub for them.
+- **"Finding Our Place"**: undergraduate research funded by a **CreativeEdge Mini-Grant** (Office of Undergraduate Research), studying what international students need and building a digital support hub for them.
 
 ## 🛠️ Past projects
 
-- **Metazone Project**: upgraded an Open Journal Systems (OJS) academic publishing platform (web hosting, MySQL, command line), mentored by Dr. Uttam Gaulee. The work earned full tuition funding for two semesters.
+- **Metazone Project**: upgraded an Open Journal Systems (OJS) academic publishing platform (web hosting, MySQL, command line).
 - **AI Chess Game**: a chess game with an AI opponent, written in Python and Pygame.
 - **Online Grocery Store**: a storefront built with HTML, CSS and JavaScript.
-- **[Nepalese Student Association website](https://github.com/BishantBasnet/nepalese-student-association)**: the site for the student organization I lead.
+- **[Nepalese Student Association website]**: the site for the student organization I lead.
 
 ## 💻 Tech stack
 
@@ -36,9 +36,9 @@ First-generation student from Pokhara, Nepal 🇳🇵, building software that so
 
 - **President**, Nepalese Student Association at Morgan State
 - **President & Co-Founder**, Morgan State Club Soccer ⚽
-- **Secretary**, ALPFA Morgan State · former **Treasurer**, Society for the Advancement of Computer Science (SACS)
+- **Secretary**, ALPFA Morgan State · 
 - **Student Assistant**, Office of International Students & Scholars (OISS)
-- I speak Nepali, English, Hindi, Urdu and Punjabi. When I'm not coding, I'm on the soccer pitch or playing guitar 🎸
+- I speak Nepali, English, Hindi, Spanish, Urdu and Punjabi,. When I'm not coding, I'm on the soccer pitch or playing guitar 🎸
 
 ## 🤝 Let's connect
 
