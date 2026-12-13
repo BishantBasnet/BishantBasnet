@@ -34,7 +34,7 @@ First-generation student from Pokhara, Nepal 🇳🇵, building software that so
 
 ## 🌍 Beyond code
 
-- **President**, Nepalese Student Association at Morgan State. I brought back an inactive organization, grew membership by about 300%, and hosted a Dashain–Tihar celebration for 300+ guests.
+- **President**, Nepalese Student Association at Morgan State
 - **President & Co-Founder**, Morgan State Club Soccer ⚽
 - **Secretary**, ALPFA Morgan State · former **Treasurer**, Society for the Advancement of Computer Science (SACS)
 - **Student Assistant**, Office of International Students & Scholars (OISS)
